@@ -49,6 +49,7 @@
         }
     }
 
+
     &__item {
         display: flex;
         flex-direction: column;
@@ -97,12 +98,20 @@
         @media screen and (min-width: 1246px) {}
 
         &-img {
-            max-width: 100%;
-            margin: 0px auto 5px auto;
+            /* mobile phones */
+            max-width: 120px;
+            margin: 0 auto 5px;
 
+            /* tablets */
             @media screen and (min-width: 728px) {
-                max-width: 100px;
-                margin: 0px auto 9px auto;
+                max-width: 120px;
+                margin: 0 auto 9px;
+            }
+
+            /* desktop / large screens */
+            @media screen and (min-width: 1246px) {
+                max-width: 160px;
+                margin: 0 auto 12px;
             }
         }
 
